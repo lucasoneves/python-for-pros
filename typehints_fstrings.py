@@ -3,7 +3,7 @@ def build_project(name, **kwargs):
   project.update(kwargs)
   return project
   
-def slugify(txt: str):
+def slugify(txt: str) -> str:
   return txt.replace(" ", "-").lower()
 
 print(slugify("Payments Api Project"))
